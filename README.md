@@ -6,7 +6,7 @@ Asin tracks Amazon prices for you. Search Amazon, add a product to your watchlis
 
 ## What you need
 
-An Asin account. Sign up for free at [asin.dev](https://www.asin.dev): the free plan tracks up to 50 products, checked daily. You sign in to Asin the first time you use the plugin.
+An Asin account. Sign up for free at [asin.dev](https://www.asin.dev): the free plan tracks up to 50 products, checked daily, with the last 30 days of price history and 200 requests a month from the plugin. The first time you use the plugin, you log in to Asin and allow access.
 
 ## What you can ask
 
@@ -19,13 +19,13 @@ An Asin account. Sign up for free at [asin.dev](https://www.asin.dev): the free 
 ## What's inside
 
 - **Asin connector**: Asin's MCP server at `https://www.asin.dev/api/mcp`. It searches Amazon, manages your watchlist and reads price history and offers.
-- **price-tracking skill**: teaches Claude when to use each tool, which ones spend credits, and to confirm before removing a product.
+- **amazon-price-tracking skill**: teaches Claude when to use each tool, which ones spend credits, and to confirm before removing a product.
 
 ## Data and privacy
 
 The plugin talks only to Asin's server at `www.asin.dev`. It sends what you ask Claude to look up or change: search keywords, ASINs and Amazon links, target prices and alert settings. Asin stores your watchlist and its price history in your account; it never sees your Amazon account or your orders. Read the [privacy policy](https://www.asin.dev/privacy-policy) and the [terms](https://www.asin.dev/terms).
 
-Each price check of a tracked product costs 1 credit, and a product checked daily uses about 30 credits a month. Claude tells you before running a tool that spends credits.
+Each price check of a tracked product costs 1 credit, and a product checked daily uses about 30 credits a month. Each alert email costs credits too, from 20 on the free plan down to 1 on Business, and the free plan emails alerts for 5 products. Claude tells you before running a tool that spends credits.
 
 ## Support
 

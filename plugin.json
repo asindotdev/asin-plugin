@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "asin",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Track Amazon prices: search Amazon, add products to your Asin watchlist, read their price history and get alerted when a price drops.",
   "author": {
     "name": "Asin",
@@ -41,7 +41,7 @@
         "composerIcon": "./assets/logo.png",
         "logo": "./assets/logo.png"
       },
-      "onboardingSkill": "./skills/price-tracking/SKILL.md",
+      "onboardingSkill": "./skills/amazon-price-tracking/SKILL.md",
       "review": {
         "test_cases": {
           "positive": [
